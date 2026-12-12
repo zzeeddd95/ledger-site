@@ -27,7 +27,7 @@ body {
 }
 a { color: var(--accent); }
 header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
-header { padding-top: 28px; display: flex; align-items: center; gap: 12px; }
+header { padding-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
 header img { width: 44px; height: 44px; border-radius: 10px; }
 header .name { font-weight: 600; font-size: 19px; }
 header .name a { color: var(--ink); text-decoration: none; }
